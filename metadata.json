@@ -1,0 +1,5 @@
+{
+  "name": "Precise Video Splitter",
+  "description": "Split videos into exact 3-second segments with 100% precision using ffmpeg.wasm re-encoding.",
+  "requestFramePermissions": []
+}
